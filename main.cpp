@@ -1,7 +1,13 @@
 #include <iostream>
+#include "namespace_demo.h"
+
+using namespace std;
 
 int main()
 {
-    std::cout << "Hello world.. " << std::endl;
+    // No std:: prefix is required
+    cout << "Hello World!" << endl;
+    // The demo:: prefix is required
+    demo::showName();
     return 0;
 }
